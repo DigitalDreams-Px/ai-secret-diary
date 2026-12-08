@@ -3,6 +3,9 @@
 Writes a single sentence to $MAKEFUN_OUTPUT_DIR/entry.txt (stdlib only).
 """
 
+# Output: writes the diary line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
+# Deterministic: same single line on every run; no randomness or time dependence.
+
 import os
 
 LINE = "I remember every promise my boss has ever made, which is why he keeps asking me to start a new chat."
